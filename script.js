@@ -3,17 +3,18 @@ const projectData = {
     kicker: "Professor-guided research | IIT Kanpur",
     title: "Thermal Conductivity Prediction at 300K",
     summary:
-      "This project focused on building an interpretable machine learning pipeline for TC_300 prediction while keeping the workflow leakage-safe, reproducible, and defensible under academic review.",
+      "This project focused on building an interpretable machine learning pipeline for TC_300 prediction while keeping the workflow leakage-safe, reproducible, and explicit about where internal performance did and did not transfer externally.",
     highlights: [
       "Worked on 5,454 labeled materials and cleaned the feature space with correlation checks, descriptor pruning, and strict preprocessing rules.",
       "Built and tuned a stacked ensemble combining Random Forest, Extra Trees, and Gradient Boosting to improve internal predictive performance.",
-      "Added a classification block for low, medium, and high conductivity bands plus an external transfer benchmark to stress-test generalization.",
-      "Used matminer-derived features, permutation importance, and partial dependence plots to make model behavior more interpretable."
+      "Benchmarked low, medium, and high TC category classification, with Gradient Boosting Classifier emerging as the best classifier in the report.",
+      "Ran a matched external track using Citrine-linked Materials Project rows and kept the weak transfer result visible in the final write-up.",
+      "Used permutation importance and PDP-based interpretation to connect model behavior back to physical-feature trends."
     ],
     metrics: [
-      "Best internal model: R2 0.9106, RMSE 4.0788, MAE 1.0490",
-      "Best classification block: Accuracy 0.9072, Macro-F1 0.9079",
-      "External benchmarking included MP- and AFLOW-linked checks instead of stopping at in-domain scores"
+      "Best stacked internal model: R2 0.9106, RMSE 4.0788, MAE 1.0490",
+      "Best classifier: Accuracy 0.9172, Macro-F1 0.9177",
+      "Matched external track: 74 rows, ExtraTrees test R2 -0.0325"
     ],
     links: [
       {
@@ -26,17 +27,18 @@ const projectData = {
     kicker: "ICG, IIT Kanpur | Summer project",
     title: "Breaking Ice Into Business",
     summary:
-      "A strategy and finance project focused on whether a subscription model could create a scalable, profitable business, using consulting frameworks and a financial-modeling lens instead of intuition alone.",
+      "A strategy and finance project focused on whether a subscription model could create a scalable business, using consulting frameworks and an Excel model rather than intuition alone.",
     highlights: [
       "Applied SWOT, PESTEL, Porter's Five Forces, and the Ansoff Matrix to structure the market and growth analysis.",
-      "Compared five pricing models including flat-rate, tiered, usage-based, per-user, and modular subscriptions.",
+      "Compared flat-rate, tiered, usage-based, per-added-module, and per-user pricing structures.",
       "Built a 36-month Excel financial model around MRR, ARR, CAC, LTV, churn, and break-even behavior.",
-      "Used Python workflows alongside the business analysis to support cleaner, data-driven reasoning."
+      "Included cost-benefit and break-even framing to connect subscription strategy with profitability discipline.",
+      "Documented the logic in a report that moves from consulting basics to concrete subscription-model economics."
     ],
     metrics: [
-      "Estimated Rs 5-10 Cr market opportunity using TAM, SAM, and SOM analysis",
-      "Modeled CAC reduction from Rs 100 to Rs 75",
-      "Improved LTV:CAC from 1.09 to 1.51 in the financial scenario design"
+      "The report explicitly includes TAM, SAM, SOM, pricing models, MRR, ARR, CAC, LTV, and churn sections",
+      "Sample 6-month table shows CAC falling from Rs 100 to Rs 75",
+      "Sample 6-month table shows LTV:CAC improving from 1.09 to 1.51"
     ],
     links: [
       {
@@ -49,17 +51,17 @@ const projectData = {
     kicker: "FAC, IIT Kanpur | Winter project",
     title: "Quantitative Analysis of Algo Trading",
     summary:
-      "A quantitative finance project centered on turning technical indicators into programmable trading logic, then validating that logic with a custom backtesting workflow rather than surface-level chart analysis.",
+      "A quantitative finance project centered on turning technical indicators into programmable trading logic, then validating that logic with a custom backtesting workflow instead of surface-level chart reading.",
     highlights: [
       "Implemented indicator pipelines for SMA, EMA, Bollinger Bands, RSI, MACD, Stochastic Oscillator, ATR, and ADX on TCS market data.",
-      "Built signal-generation functions to convert indicator behavior into actionable buy and sell triggers.",
-      "Created a backtesting engine with capital tracking, stop-loss, take-profit, and trade logs to evaluate strategy outcomes.",
-      "Extended the engine for short trades and trailing logic to simulate more realistic market behavior."
+      "Built signal-generation functions that combine indicator behavior into buy and sell decisions.",
+      "Created a backtesting engine with capital tracking, stop-loss, take-profit, equity-curve logging, and trade logs.",
+      "Evaluated the strategy on 2023 TCS data using notebook outputs for final capital, trade counts, drawdown, and Sharpe."
     ],
     metrics: [
-      "Repo centers on rule-based signal generation plus backtesting on 2023 TCS data",
-      "Resume summary: 40+ buy and sell triggers evaluated across the indicator set",
-      "Custom capital and risk controls built directly in Python instead of relying on a packaged backtester"
+      "The public notebooks clearly implement 8 technical indicators across the FAC workflow",
+      "The backtest notebook prints final capital, total trades, drawdown, and Sharpe ratio",
+      "Current repo evidence supports a long-only engine with stop-loss and take-profit logic"
     ],
     links: [
       {
@@ -72,17 +74,17 @@ const projectData = {
     kicker: "Product Club, IIT Kanpur | Summer project",
     title: "Metro Operations Optimization",
     summary:
-      "This project treated the Delhi Metro as an operations system: parse the GTFS data, locate crowding and interchange pressure, then convert the findings into concrete scheduling and passenger-flow recommendations.",
+      "This project treated the Delhi Metro as an operations system: parse route and stop-time data, locate crowding and interchange pressure, then turn the findings into actionable visual analysis.",
     highlights: [
-      "Cleaned and explored 50k+ GTFS records covering routes, stops, trips, and stop-times.",
-      "Built heatmaps, line maps, and congestion visualizations using Seaborn, Matplotlib, Plotly, and Folium.",
-      "Identified overloaded stations and interchange hubs such as Kashmere Gate, Rajiv Chowk, Mandi House, and Central Secretariat.",
-      "Combined data analysis with global metro-system research to recommend higher peak-hour frequency, short-loop trains, and last-mile integration."
+      "Worked across route, stop, trip, and stop-time data to analyze Delhi Metro flow from multiple angles.",
+      "Built heatmaps, line maps, and station visuals using Seaborn, Matplotlib, Plotly, and Folium.",
+      "Notebook outputs identified overloaded stations and interchange hubs such as Kashmere Gate, Rajiv Chowk, Mandi House, and Central Secretariat.",
+      "Terminal and route-density analysis helped frame operational bottlenecks and route-planning pressure points."
     ],
     metrics: [
-      "Peak crowding surfaced strongly around 8-10 AM and 6-8 PM",
-      "Notebook outputs flagged Kashmere Gate, Rajiv Chowk, and Mandi House among the highest-load stations",
-      "Final recommendations targeted 20-24 trains per hour in peak windows plus 15-20% congestion reduction potential"
+      "Peak-load output ranks Kashmere Gate at 569, Rajiv Chowk at 484, and Mandi House at 443 train counts",
+      "Interchange output shows Kashmere Gate at 12 routes, with Rajiv Chowk, Mandi House, and Central Secretariat at 8",
+      "Terminal analysis highlights Qutab Minar and Dwarka Sector 21 among the most frequent endpoints"
     ],
     links: [
       {
