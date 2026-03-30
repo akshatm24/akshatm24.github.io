@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akshat Mittal | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Akshat Mittal, a Materials Science undergraduate at IIT Kanpur building machine learning, strategy, finance, and operations projects."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="progress-shell" aria-hidden="true">
+      <span class="progress-line" id="progressLine"></span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#top">Akshat Mittal</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#profile">Profile</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-button" href="assets/docs/akshat-mittal-resume.pdf" target="_blank" rel="noreferrer">
+        Resume
+      </a>
+    </header>
+
+    <main>
+      <section class="hero section" id="top">
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Materials Science undergraduate at IIT Kanpur</p>
+            <h1>
+              Akshat
+              <span>Mittal</span>
+            </h1>
+            <p class="hero-lead">
+              I build analytical systems across
+              <span class="hero-cycle" id="heroCycle">materials</span>.
+              My work sits where data meets decisions, from thermal conductivity prediction to metro
+              operations and subscription business strategy.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#work">View selected work</a>
+              <a
+                class="button button-secondary"
+                href="assets/docs/akshat-mittal-resume.pdf"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Download resume
+              </a>
+            </div>
+
+            <div class="hero-links" aria-label="Quick links">
+              <a href="mailto:akshatm24@iitk.ac.in">akshatm24@iitk.ac.in</a>
+              <a href="https://github.com/akshatm24" target="_blank" rel="noreferrer">GitHub</a>
+              <a
+                href="https://www.linkedin.com/in/akshat-mittal-809029316?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+                target="_blank"
+                rel="noreferrer"
+              >
+                LinkedIn
+              </a>
+            </div>
+
+            <ul class="hero-stats" aria-label="Highlights">
+              <li>
+                <strong>5,454+</strong>
+                <span>materials modeled in the TC_300 pipeline</span>
+              </li>
+              <li>
+                <strong>0.9106</strong>
+                <span>best R2 on thermal conductivity prediction</span>
+              </li>
+              <li>
+                <strong>50k+</strong>
+                <span>Delhi Metro GTFS records analyzed</span>
+              </li>
+              <li>
+                <strong>99.1</strong>
+                <span>JEE Main percentile</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-side reveal">
+            <div class="portrait-shell">
+              <img src="assets/images/akshat-avatar.png" alt="Portrait of Akshat Mittal" />
+            </div>
+            <div class="focus-panel">
+              <p class="eyebrow">Current focus</p>
+              <ul>
+                <li>Machine learning for scientific and operational data</li>
+                <li>Quantitative analysis for finance and strategy</li>
+                <li>Clean, interpretable systems that hold up under review</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band reveal">
+        <p>
+          Building from data to decision across materials, markets, and mobility with a bias toward
+          clarity, evidence, and practical execution.
+        </p>
+      </section>
+
+      <section class="discipline-band reveal" aria-label="Core strengths">
+        <div class="discipline-item">
+          <span>Scientific ML</span>
+          <p>Interpretable models, validation discipline, feature reasoning</p>
+        </div>
+        <div class="discipline-item">
+          <span>Strategy</span>
+          <p>Market sizing, pricing logic, financial modeling, structured analysis</p>
+        </div>
+        <div class="discipline-item">
+          <span>Operations</span>
+          <p>System bottlenecks, peak-load analysis, visual decision support</p>
+        </div>
+      </section>
+
+      <section class="section work-section" id="work">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2>Four projects that pushed me across machine learning, business strategy, and systems thinking.</h2>
+        </div>
+
+        <div class="projects">
+          <article class="project-row reveal">
+            <div class="project-copy">
+              <p class="project-kicker">Professor-guided research | Jan '26 - Mar '26</p>
+              <h3>Thermal Conductivity Prediction at 300K</h3>
+              <p class="project-summary">
+                Built a leakage-safe, interpretable machine learning pipeline for thermal conductivity
+                prediction under Prof. Somnath Bhowmick, covering feature pruning, stacked regression,
+                classification, and external transfer checks.
+              </p>
+              <p class="project-stack">Python, Scikit-learn, Matminer, Pandas, Partial Dependence Plots</p>
+              <div class="project-actions">
+                <button class="text-action" type="button" data-open-project="thermal">Open case notes</button>
+                <a
+                  class="text-action"
+                  href="assets/docs/thermal-conductivity-report.pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Read report
+                </a>
+              </div>
+            </div>
+            <div class="project-visual project-visual-image">
+              <img
+                src="assets/images/thermal-feature-importance.png"
+                alt="Feature importance chart from the thermal conductivity project"
+              />
+              <div class="metric-strip">
+                <span>R2 0.9106</span>
+                <span>RMSE 4.08</span>
+                <span>Macro-F1 0.9079</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-row reveal">
+            <div class="project-copy">
+              <p class="project-kicker">ICG, IIT Kanpur | May '25 - Jun '25</p>
+              <h3>Breaking Ice Into Business</h3>
+              <p class="project-summary">
+                Evaluated subscription-model economics through consulting frameworks, pricing analysis,
+                market sizing, and a 36-month financial model designed to stress-test growth and retention.
+              </p>
+              <p class="project-stack">Consulting frameworks, Excel modeling, Python analytics, business strategy</p>
+              <div class="project-actions">
+                <button class="text-action" type="button" data-open-project="business">Open case notes</button>
+                <a
+                  class="text-action"
+                  href="assets/docs/breaking-ice-into-business-report.pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  View report
+                </a>
+              </div>
+            </div>
+            <div class="project-visual project-visual-signal business-signal">
+              <p class="signal-label">Revenue lens</p>
+              <strong>Rs 5-10 Cr</strong>
+              <span>market opportunity mapped with TAM, SAM, SOM, and pricing-model comparisons</span>
+            </div>
+          </article>
+
+          <article class="project-row reveal">
+            <div class="project-copy">
+              <p class="project-kicker">FAC, IIT Kanpur | Dec '24 - Jan '25</p>
+              <h3>Quantitative Analysis of Algo Trading</h3>
+              <p class="project-summary">
+                Built a rule-based trading workflow on TCS data with custom signal generation, a
+                backtesting engine, risk controls, and support for short positions and trailing exits.
+              </p>
+              <p class="project-stack">Python, yfinance, Matplotlib, technical indicators, backtesting</p>
+              <div class="project-actions">
+                <button class="text-action" type="button" data-open-project="trading">Open case notes</button>
+                <a
+                  class="text-action"
+                  href="https://github.com/akshatm24/FAC_ALGORITHMICTRADING"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  GitHub repo
+                </a>
+              </div>
+            </div>
+            <div class="project-visual project-visual-signal trading-signal">
+              <p class="signal-label">Trading engine</p>
+              <strong>7+ indicators</strong>
+              <span>signal fusion across SMA, EMA, Bollinger Bands, RSI, MACD, ATR, ADX, and more</span>
+            </div>
+          </article>
+
+          <article class="project-row reveal">
+            <div class="project-copy">
+              <p class="project-kicker">Product Club, IIT Kanpur | May '25 - Jun '25</p>
+              <h3>Metro Operations Optimization</h3>
+              <p class="project-summary">
+                Analyzed Delhi Metro GTFS data to surface peak-hour crowding, identify overloaded
+                interchanges, and propose route-frequency and last-mile improvements backed by visual maps.
+              </p>
+              <p class="project-stack">Pandas, Seaborn, Matplotlib, Folium, GTFS analytics</p>
+              <div class="project-actions">
+                <button class="text-action" type="button" data-open-project="metro">Open case notes</button>
+                <a
+                  class="text-action"
+                  href="https://github.com/akshatm24/Metro-Optimisation"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  GitHub repo
+                </a>
+              </div>
+            </div>
+            <div class="project-visual project-visual-signal metro-signal">
+              <p class="signal-label">Urban systems</p>
+              <strong>50k+ rows</strong>
+              <span>GTFS records explored to isolate Rajiv Chowk, Kashmere Gate, and other bottlenecks</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section profile-section" id="profile">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Profile</p>
+          <h2>Academic discipline, cross-functional curiosity, and a strong pull toward high-signal problems.</h2>
+        </div>
+
+        <div class="profile-grid">
+          <section class="profile-card reveal">
+            <p class="eyebrow">Education</p>
+            <h3>Indian Institute of Technology Kanpur</h3>
+            <p class="profile-detail">B.Tech. in Materials Science and Engineering | 2024 - Present</p>
+            <ul class="detail-list">
+              <li>CPI: 7.9 / 10.0</li>
+              <li>Third-semester SPI: 9.3 / 10.0</li>
+              <li>Class XII: 96.2% | Class X: 96.4%</li>
+            </ul>
+          </section>
+
+          <section class="profile-card reveal">
+            <p class="eyebrow">Leadership</p>
+            <h3>Campus roles</h3>
+            <ul class="detail-list">
+              <li>Secretary, Research Wing, Academics and Career Council, IITK</li>
+              <li>Secretary, Materials Society, Academics and Career Council, IITK</li>
+              <li>Coordinated sessions, outreach, interviews, and faculty-student initiatives</li>
+            </ul>
+          </section>
+
+          <section class="profile-card reveal">
+            <p class="eyebrow">Toolkit</p>
+            <h3>Technical stack</h3>
+            <div class="skill-rows" aria-label="Technical skills">
+              <p><span>Languages</span> Python, C, C++, SQL</p>
+              <p><span>Data and ML</span> NumPy, Pandas, Scikit-learn, Keras, SciPy, Matplotlib</p>
+              <p><span>Tools</span> Git, LaTeX, Jupyter, Seaborn, Folium</p>
+            </div>
+          </section>
+
+          <section class="profile-card reveal">
+            <p class="eyebrow">Highlights</p>
+            <h3>Academic milestones</h3>
+            <ul class="detail-list">
+              <li>MVPP Scholarship recipient for scientific aptitude with a 0.05% selection rate</li>
+              <li>JEE Advanced AIR 10037 among 1.8 lakh candidates</li>
+              <li>JEE Main 99.1 percentile among 14 lakh+ candidates</li>
+              <li>Volunteer at PRAYAS, IITK, mentoring middle-school students in math and science</li>
+            </ul>
+          </section>
+        </div>
+      </section>
+
+      <section class="section contact-section reveal" id="contact">
+        <p class="eyebrow">Contact</p>
+        <h2>Open to research, analytics, and strategy-driven collaborations.</h2>
+        <p class="contact-copy">
+          If you are building something that needs a careful analytical mind and a strong execution loop,
+          I would love to hear about it.
+        </p>
+        <div class="contact-links">
+          <a class="button button-primary" href="mailto:akshatm24@iitk.ac.in">Email me</a>
+          <a
+            class="button button-secondary"
+            href="https://github.com/akshatm24"
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub
+          </a>
+          <a
+            class="button button-secondary"
+            href="https://www.linkedin.com/in/akshat-mittal-809029316?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+            target="_blank"
+            rel="noreferrer"
+          >
+            LinkedIn
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Designed and built for GitHub Pages.</p>
+      <a href="assets/docs/akshat-mittal-resume.pdf" target="_blank" rel="noreferrer">Resume PDF</a>
+    </footer>
+
+    <aside class="project-panel" id="projectPanel" aria-hidden="true">
+      <div class="panel-backdrop" data-close-panel></div>
+      <div class="panel-card" role="dialog" aria-modal="true" aria-labelledby="panelTitle">
+        <button class="panel-close" type="button" aria-label="Close project details" data-close-panel>
+          Close
+        </button>
+        <p class="panel-kicker" id="panelKicker"></p>
+        <h3 id="panelTitle"></h3>
+        <p class="panel-summary" id="panelSummary"></p>
+        <div class="panel-grid">
+          <section>
+            <h4>What I built</h4>
+            <ul id="panelHighlights"></ul>
+          </section>
+          <section>
+            <h4>Signal</h4>
+            <ul id="panelMetrics"></ul>
+          </section>
+        </div>
+        <div class="panel-links" id="panelLinks"></div>
+      </div>
+    </aside>
+  </body>
+</html>
