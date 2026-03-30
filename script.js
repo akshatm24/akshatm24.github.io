@@ -95,7 +95,7 @@ const projectData = {
   }
 };
 
-const cycleWords = ["materials", "markets", "mobility", "strategy"];
+const cycleWords = ["materials", "finance", "AI workflows", "systems"];
 const heroCycle = document.getElementById("heroCycle");
 const progressLine = document.getElementById("progressLine");
 const projectPanel = document.getElementById("projectPanel");
